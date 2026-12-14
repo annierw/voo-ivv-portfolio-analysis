@@ -64,7 +64,7 @@ Using Excel formulas and dynamic array functions, I compared the two portfolios 
 
 - Microsoft Excel
 - Excel formulas and dynamic array functions
-- PivotTables and charts
+- Tables and charts
 - Data validation and conditional formatting
 
 ## Project Files
