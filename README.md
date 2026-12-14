@@ -52,7 +52,7 @@ Using Excel formulas and dynamic array functions, I compared the two portfolios 
 
 ## Dashboard Preview
 
-<!-- Add dashboard screenshot here after uploading it to the repository. -->
+![Portfolio Comparison Dashboard](dashboard.png)
 
 ## Limitations
 
